@@ -8,6 +8,10 @@ MACS3 identifies peaks in ChIP-seq, ATAC-seq and other DNA enrichment data.
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**MACS3 3.1.0** provides `macs3` for peak calling, bedGraph operations and other subcommands such as `hmmratac`. Select `Rscript` after the launcher to render generated model plots. Pretrained models, blacklists and reference databases are separate inputs.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
