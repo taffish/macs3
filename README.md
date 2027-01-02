@@ -8,7 +8,7 @@ MACS3 is developed by the [MACS3 project](https://macs3-project.github.io/MACS/)
 
 **TAFFISH Tool** · `macs3` · `3.1.0-r1`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/macs3/3.1.0-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/macs3/3.1.0-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/macs3) and [GHCR](https://github.com/taffish/macs3/pkgs/container/macs3).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
